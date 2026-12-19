@@ -123,3 +123,14 @@ body {
     align-items: center;
   }
 }
+@media (min-width: 1200px) {
+  .profile-card {
+    padding: 36px;
+    gap: 32px;
+  }
+
+  .profile-avatar {
+    width: 150px;
+    height: 150px;
+  }
+}
