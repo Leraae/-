@@ -134,3 +134,35 @@ body {
     height: 150px;
   }
 }
+.message--success {
+  color: #00A896;
+  font-weight: bold;
+}
+
+.message--error {
+  color: #D64545;
+  font-weight: bold;
+}
+.is-hidden {
+  display: none;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tab-button {
+  padding: 8px 14px;
+  border: 1px solid #b8c2cc;
+  background-color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tab-button.is-active {
+  background-color: #1f3a5f;
+  color: #fff;
+  border-color: #1f3a5f;
+}

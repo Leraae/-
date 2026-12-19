@@ -9,6 +9,20 @@ function validateLogin(login, password) {
 
   return "Неверный логин или пароль";
 }
+const form = document.querySelector(".login-form");
+const message = document.querySelector("#login-message");
+
+if (form && message) {
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const login = document.querySelector("#login").value;
+    const password = document.querySelector("#pwd").value;
+    message.textContent = validateLogin(login, password);
+    const isSuccess = login === "ivanov" && password === "student123";
+message.classList.toggle("message--success", isSuccess);
+message.classList.toggle("message--error", !isSuccess);
+  });
+}
 
 console.log(validateLogin("", ""));
 console.log(validateLogin("ivanov", "wrong"));
@@ -33,3 +47,29 @@ function getAverageGrade(gradesList) {
 
 console.log(getGradesBySemester(grades, 3));
 console.log(getAverageGrade(grades));
+const tabButtons = document.querySelectorAll(".tab-button");
+const tabPanels = document.querySelectorAll(".tab-panel");
+
+if (tabButtons.length > 0 && tabPanels.length > 0) {
+  tabButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      tabButtons.forEach((b) => b.classList.remove("is-active"));
+      tabPanels.forEach((p) => p.classList.add("is-hidden"));
+
+      btn.classList.add("is-active");
+      const targetPanel = document.querySelector(btn.dataset.target);
+      if (targetPanel) {
+        targetPanel.classList.remove("is-hidden");
+      }
+    });
+  });
+}
+const list = document.querySelector("#grades-list");
+
+if (list && Array.isArray(grades)) {
+  grades.forEach((g) => {
+    const item = document.createElement("li");
+    item.textContent = `${g.subject} — ${g.grade}`;
+    list.appendChild(item);
+  });
+}
