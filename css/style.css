@@ -27,7 +27,6 @@ body {
   padding: 0 16px;
 }
 
-/* Форма входа */
 .login-form {
   display: flex;
   flex-direction: column;
@@ -52,6 +51,10 @@ body {
   font-size: 16px;
 }
 
+.login-form input.input--error {
+  border-color: #D64545;
+}
+
 .checkbox-label {
   display: flex;
   align-items: center;
@@ -68,7 +71,46 @@ body {
   cursor: pointer;
 }
 
-/* Карточка профиля (мобильный вид — колонка) */
+#login-message {
+  max-width: 400px;
+  margin: 12px auto 0;
+  text-align: center;
+}
+
+.message--success {
+  color: #00A896;
+  font-weight: bold;
+}
+
+.message--error {
+  color: #D64545;
+  font-weight: bold;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tab-button {
+  padding: 8px 14px;
+  border: 1px solid #b8c2cc;
+  background-color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tab-button.is-active {
+  background-color: #1f3a5f;
+  color: #fff;
+  border-color: #1f3a5f;
+}
+
+.is-hidden {
+  display: none;
+}
+
 .profile-card {
   display: flex;
   flex-direction: column;
@@ -122,8 +164,15 @@ body {
     flex-direction: row;
     align-items: center;
   }
+
+  .profile-field {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16px;
+  }
 }
-@media (min-width: 1200px) {
+
+@media(min-width: 1200px) {
   .profile-card {
     padding: 36px;
     gap: 32px;
@@ -133,36 +182,4 @@ body {
     width: 150px;
     height: 150px;
   }
-}
-.message--success {
-  color: #00A896;
-  font-weight: bold;
-}
-
-.message--error {
-  color: #D64545;
-  font-weight: bold;
-}
-.is-hidden {
-  display: none;
-}
-
-.tabs {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 16px;
-}
-
-.tab-button {
-  padding: 8px 14px;
-  border: 1px solid #b8c2cc;
-  background-color: #fff;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-.tab-button.is-active {
-  background-color: #1f3a5f;
-  color: #fff;
-  border-color: #1f3a5f;
 }

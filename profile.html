@@ -13,17 +13,13 @@
 
   <main class="main-content">
     <nav class="tabs">
+      <button type="button" class="tab-button" data-target="#tab-about">О себе</button>
   <button type="button" class="tab-button is-active" data-target="#tab-profile">Профиль</button>
   <button type="button" class="tab-button" data-target="#tab-grades">Оценки</button>
 </nav>
 
 <section id="tab-profile" class="tab-panel">
-  <!-- здесь твоя существующая карточка профиля .profile-card -->
-</section>
 
-<section id="tab-grades" class="tab-panel is-hidden">
-  <ul id="grades-list"></ul>
-</section>
     <h1>Личный кабинет</h1>
 
     <section class="profile-card">
@@ -56,7 +52,16 @@
           <span class="profile-field__label">Телефон</span>
           <span class="profile-field__value">+7 968 101 15 32</span>
         </div>
-      </div>
+        </div>
+        </section>
+        </section>
+
+          <section id="tab-grades" class="tab-panel is-hidden">
+      <ul id="grades-list"></ul>
+    </section>
+
+    <section id="tab-about" class="tab-panel is-hidden">
+      <p>Кратко о себе: учусь :()</p>
     </section>
   </main>
 
