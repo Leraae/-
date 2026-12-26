@@ -80,7 +80,11 @@ function getTopGradeSubject(gradesList) {
     item.grade > best.grade ? item : best
   );
 }
+const sem1Grades = getGradesBySemester(grades, 1);
+const sem2Grades = getGradesBySemester(grades, 2);
+const yearGrades = [...sem1Grades, ...sem2Grades];
 
+console.log("Средний балл за год", getAverageGrade(yearGrades));
 const selectedSemesters = [1, 2];
 console.log("Семестры:", selectedSemesters);
 console.log("Общий итог за семестры:", getTotalBySemesters(grades, selectedSemesters));
